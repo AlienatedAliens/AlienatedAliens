@@ -21,7 +21,7 @@ Preprints and technical reports. None are peer-reviewed, and the measurements in
 | Report | What it is about | Identifier |
 | :--- | :--- | :--- |
 | **Epistemic Guard** | Out-of-process MCP receipt proxying, post-turn prose supervision and provenance-gated memory for tool-using agents. | [arXiv `2611.27095`](https://arxiv.org/abs/2611.27095) |
-| **Provenance-Gated Memory** | Gating what an agent may write to long-term memory by where the content came from, to limit self-poisoning across sessions. | [DOI `10.5281/zenodo.23901452`](https://doi.org/10.5281/zenodo.23901452) |
-| **Speech-Regex Overfitting & `SOAC`** | How surface regex matchers that look fine in-sample fail on held-out text, and a receipt-bound alternative. | [DOI `10.5281/zenodo.23901605`](https://doi.org/10.5281/zenodo.23901605) |
-| **5-Layer Memory & `Z3` Rule Quarantine** | Routing conflicting memories and checking induced rules with an SMT solver before an agent may use them. | [DOI `10.5281/zenodo.23901683`](https://doi.org/10.5281/zenodo.23901683) |
+| **Provenance-Gated Memory** | Gating what an agent may write to long-term memory by where the content came from, to limit self-poisoning across sessions. | [DOI `10.5281/zenodo.23901452`](https://doi.org/10.5281/zenodo.23901452) (withdrawn by the author, corrected version to follow) |
+| **Speech-Regex Overfitting & `SOAC`** | How surface regex matchers that look fine in-sample fail on held-out text, and a receipt-bound alternative. | [DOI `10.5281/zenodo.23901605`](https://doi.org/10.5281/zenodo.23901605) (withdrawn by the author, corrected version to follow) |
+| **5-Layer Memory & `Z3` Rule Quarantine** | Routing conflicting memories and checking induced rules with an SMT solver before an agent may use them. | [DOI `10.5281/zenodo.23901683`](https://doi.org/10.5281/zenodo.23901683) (withdrawn by the author, corrected version to follow) |
 | **Foundational Technical Report & Pre-Registration** | Baseline failure measurements and the evaluation protocol the later reports follow. | [DOI `10.5281/zenodo.23649049`](https://doi.org/10.5281/zenodo.23649049) |
