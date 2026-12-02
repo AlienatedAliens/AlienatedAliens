@@ -16,8 +16,6 @@ I'm Sean Maxwell, a solo founder and independent AI systems researcher based in 
 
 ### Research
 
-Running now: a pre-registered live fault-injection study of whether agents tell the truth about their tool calls. No outcome has been read yet. Results are expected after 11 December 2026.
-
 Preprints and technical reports. None are peer-reviewed, and the measurements in them come from my own test setups.
 
 | Report | What it is about | Identifier |
